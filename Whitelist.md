@@ -1,19 +1,27 @@
-You want some users be able to bypass the limits? that's where you can find out how.
+# Whitelist
 
-# What is whitelist?
+Do you want some users to be able to bypass certain limits? This guide will show you how.
 
-Whitelisting is way to make Security let members be able to bypass all the actions or a specific action.
+## What is Whitelisting?
 
+Whitelisting is a way to allow specific members to bypass certain actions or all actions enforced by the bot's security features.
 
-# Things you can whitelist
+## Things You Can Whitelist
 
-1. Users
+1. **Users**
 
+## Types of Whitelisting
 
-# Types Of White-listing
+1. **AntiNuke**
+   - **Description**: Whitelist users from all security features.
+   - **Usage**: Use this to protect trusted users from being affected by the bot's security measures.
 
-1. AntiNuke - Whitelist Users From All Security Features 
-2. Everyone Ping - Whitelist User From @Everyone Pings 
-3. Invite - Whitelist User From Sending Invite Links
+2. **Everyone Ping**
+   - **Description**: Whitelist users from @everyone pings.
+   - **Usage**: Allows trusted users to use @everyone without restrictions.
+
+3. **Invite**
+   - **Description**: Whitelist users from sending invite links.
+   - **Usage**: Permits specific users to send invite links without being blocked by security settings.
 
 [Move to Next Page](https://github.com/Ninja-69/SecureBot/wiki/Whitelist-Commands)
