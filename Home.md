@@ -22,3 +22,4 @@ After adding Security, you must move the role to the highest or a higher positio
 
 
 
+[Move To Next Page](https://github.com/Ninja-69/SecureBot/wiki/Anti-Nuke)
