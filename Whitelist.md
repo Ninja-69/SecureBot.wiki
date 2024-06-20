@@ -15,3 +15,5 @@ Whitelisting is way to make Security let members be able to bypass all the actio
 1. AntiNuke - Whitelist Users From All Security Features 
 2. Everyone Ping - Whitelist User From @Everyone Pings 
 3. Invite - Whitelist User From Sending Invite Links
+
+[Move to Next Page](https://github.com/Ninja-69/SecureBot/wiki/Whitelist-Commands)
