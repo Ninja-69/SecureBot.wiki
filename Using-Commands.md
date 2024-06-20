@@ -20,3 +20,5 @@ We currently have two types of punishments
 Powerful Mode to Secure your Server Using **Discord Powers**
             1. It operates the offender by `Banning`
            2. It bans the offender by Discord Powers.
+
+[Move to Next Page](https://github.com/Ninja-69/SecureBot/wiki/Whitelist)
