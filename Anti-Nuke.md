@@ -27,3 +27,4 @@ There are several reasons that a user wont get punished even after reaching the 
 * The user is whitelisted
 * The user have owner permit
 
+[Move to Next Page](https://github.com/Ninja-69/SecureBot/wiki/Using-Commands)
