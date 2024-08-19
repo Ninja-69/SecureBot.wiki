@@ -13,3 +13,6 @@ Below is a list of available commands for setting up and managing the automod fe
 ## automod
 - **Description**: Manages the automod settings and enables or disables various automod features.
 - **Usage**: `&automod <setting> <value>`
+
+
+[Move-To-Next-Page](https://github.com/Ninja-69/SecureBot/wiki/Logging-Commands)
