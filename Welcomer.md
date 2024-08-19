@@ -66,3 +66,6 @@ Follow the steps below to set up the welcome system on your server:
    - This will clear all custom settings and revert to the default setup.
 
 By following these steps, you can successfully set up and manage the welcome system for your server!
+
+
+[Move-To-Next-Page](https://github.com/Ninja-69/SecureBot/wiki/Whitelist)
