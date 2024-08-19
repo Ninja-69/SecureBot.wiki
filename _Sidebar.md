@@ -5,7 +5,7 @@
 - [Moderation](Moderation)
 - [Utility Commands](Utility-Commands)
 - [Voice Commands](Voice-Commands)
-- [Welcomer](Welcomer-Commands)
+- [Welcomer](Welcomer)
 - [Whitelist](Whitelist)
   - [Whitelist Commands](Whitelist-Commands)
   - [Invite](https://discord.com/oauth2/authorize?client_id=1252919845188796478&permissions=8&integration_type=0&scope=bot+applications.commands)
