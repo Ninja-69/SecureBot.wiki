@@ -89,3 +89,6 @@ Below is a list of available commands for retrieving various types of informatio
 ## snipe
 - **Description**: Retrieves the last deleted message in a channel.
 - **Usage**: `&snipe`
+
+
+[Move-To-Next-Page](https://github.com/Ninja-69/SecureBot/wiki/Voice-Commands)
