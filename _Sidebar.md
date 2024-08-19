@@ -2,7 +2,7 @@
 - [Anti Nuke](Anti-Nuke)
 - [AutoMod Commands](AutoMod-Commands)
 - [Logging Commands](Logging-Commands)
-- [Moderation](Moderation-Commands)
+- [Moderation](Moderation)
 - [Utility Commands](Utility-Commands)
 - [Voice Commands](Voice-Commands)
 - [Welcomer](Welcomer-Commands)
