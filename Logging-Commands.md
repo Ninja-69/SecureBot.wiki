@@ -41,3 +41,5 @@ Below is a list of available commands for setting up and managing logs on your s
 ## vclog
 - **Description**: Logs voice channel-related events such as joins, leaves, and moves.
 - **Usage**: `&vclog <#channel>`
+
+[Move-To-Next-Page](https://github.com/Ninja-69/SecureBot/wiki/Moderation)
