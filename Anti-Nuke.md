@@ -27,4 +27,14 @@ There are several reasons that a user wont get punished even after reaching the 
 * The user is whitelisted
 * The user have owner permit
 
+
+## How to Setup Antinuke system
+1. Make sure There Isn't any other Antinuke bots settuped - it would cause a issues like bots Banning each other and more causing choas of bots
+2. Make Sure To But SecureBot Role At Top 
+3. The User Command
+- &Antinuke enable
+
+
+
+
 [Move to Next Page](https://github.com/Ninja-69/SecureBot/wiki/Using-Commands)
