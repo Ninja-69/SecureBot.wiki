@@ -37,4 +37,4 @@ There are several reasons that a user wont get punished even after reaching the 
 
 
 
-[Move to Next Page](https://github.com/Ninja-69/SecureBot/wiki/Using-Commands)
+[Move to Next Page](https://github.com/Ninja-69/SecureBot/wiki/AutoMod-Commands)
