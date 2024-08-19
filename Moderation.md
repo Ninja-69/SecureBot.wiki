@@ -93,3 +93,5 @@ Below is a list of available commands for the bot along with their descriptions 
 ## unmute
 - **Description**: Unmutes a user in the server.
 - **Usage**: `&unmute <user>`
+
+[Move-To-Next-Page](https://github.com/Ninja-69/SecureBot/wiki/Utility-Commands)
