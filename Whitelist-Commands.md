@@ -19,7 +19,7 @@ You can add or remove users from the whitelist with the following commands:
   ```&unwhitelist @user```
   - `@user` stands for the username of the user you want to remove from the whitelist.
 
-
+# Thanks For Choosing SecureBot 
 
   - [Invite](https://discord.com/oauth2/authorize?client_id=1252919845188796478&permissions=8&integration_type=0&scope=bot+applications.commands)
 - [Support](https://discord.com/invite/rvvBTMvhBv)
