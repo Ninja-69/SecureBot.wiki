@@ -61,3 +61,5 @@ Below is a list of available commands for managing voice channels on your server
 ## join2create
 - **Description**: Automatically creates a new voice channel when a user joins a specific "Join2Create" channel.
 - **Usage**: `&join2create <#voice_channel>`
+
+[Move-To-Next-Page](https://github.com/Ninja-69/SecureBot/wiki/Welcomer)
