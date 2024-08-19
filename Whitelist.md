@@ -29,7 +29,7 @@ And then choose in which you have to whitelist user , or you can whitelist in al
  : **Webhook Management**
  : **Emojis & Stickers Management**
 
-> Or you can click on `Add this User To All Cateogary` To Add the following user Whitelist to all categories available.
+ Or you can click on `Add this User To All Cateogary` To Add the following user Whitelist to all categories available.
 
 
 
