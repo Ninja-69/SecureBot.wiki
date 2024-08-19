@@ -1,5 +1,5 @@
 
-### HOW TO SETUP?
+### HOW TO SETUP AntiNuke?
  Type `&antinuke enable`
  Send the command.
 And Done Bot Will Setup By Itself In Few Seconds!
