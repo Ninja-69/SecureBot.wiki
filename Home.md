@@ -8,7 +8,7 @@
 
 ## Adding the bot
 
-[Invite the bot using this link](https://discord.com/oauth2/authorize?client_id=1252919845188796478&permissions=8&integration_type=0&scope=bot+applications.commands
+[Invite the bot using this link](https://discord.com/oauth2/authorize?client_id=1252919845188796478&permissions=8&integration_type=0&scope=bot+applications.commands)
 
 
 
